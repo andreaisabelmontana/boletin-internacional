@@ -3597,7 +3597,7 @@
       "verified": false,
       "live": true,
       "firstSeen": "2026-12-16T07:08:14.743Z",
-      "lastChecked": "2026-12-18T09:59:04.215Z",
+      "lastChecked": "2026-12-18T16:28:41.098Z",
       "sourceUrl": "https://bogota.gov.co/boletin-oferta-internacional/kranj-foto-fest-2027-premio-y-exposicion-fotografica-en-europa"
     },
     {
@@ -3627,7 +3627,7 @@
       "verified": false,
       "live": true,
       "firstSeen": "2026-12-16T07:08:14.743Z",
-      "lastChecked": "2026-12-18T09:59:04.215Z",
+      "lastChecked": "2026-12-18T16:28:41.098Z",
       "sourceUrl": "https://bogota.gov.co/boletin-oferta-internacional/otf-apoyo-gratuito-en-comunicacion-y-diseno-para-proyectos-digitales"
     },
     {
@@ -3657,7 +3657,7 @@
       "verified": false,
       "live": true,
       "firstSeen": "2026-12-16T07:08:14.743Z",
-      "lastChecked": "2026-12-18T09:59:04.215Z",
+      "lastChecked": "2026-12-18T16:28:41.098Z",
       "sourceUrl": "https://bogota.gov.co/boletin-oferta-internacional/winston-fellowship-2027-becas-completas-para-construir-paz"
     },
     {
@@ -4023,8 +4023,19 @@
   ],
   "sync": {
     "state": "ok",
-    "lastSuccess": "2026-12-18T09:59:04.215Z",
-    "updated": 40,
-    "warnings": []
+    "lastSuccess": "2026-12-18T16:28:41.098Z",
+    "updated": 3,
+    "warnings": [
+      "Error: HTTP 502",
+      "Error: HTTP 502",
+      "TimeoutError: The operation was aborted due to timeout",
+      "Paulo Freire+ 2027: beca doctoral en España para descendientes de asturianos: Error: HTTP 502",
+      "IDFA Bertha Fund 2027: hasta 25.000 euros para cineastas de Bogotá: Error: HTTP 502",
+      "Fondo DDF 2027: hasta 250.000 euros para cadenas agrícolas sostenibles: Error: HTTP 502",
+      "FAO 2027: gana 10.000 dólares con innovaciones agroalimentarias desde Bogotá: Error: HTTP 502",
+      "Bogotá puede postularse como sede del Día Mundial de la Limpieza 2027: TimeoutError: The operation was aborted due to timeout",
+      "IKI 2026: hasta 800.000 euros para proyectos climáticos y ambientales: TimeoutError: The operation was aborted due to timeout",
+      "Erasmus+ 2027: hasta 60.000 euros para cátedras universitarias en Bogotá: Error: HTTP 502"
+    ]
   }
 }
